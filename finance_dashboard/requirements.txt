@@ -1,0 +1,33 @@
+# Core Django
+Django==6.0.2
+
+# REST API
+djangorestframework==3.17.1
+
+# Database
+mysqlclient==2.2.8  # For MySQL (optional, use SQLite for simplicity)
+# psycopg2-binary==2.9.9  # For PostgreSQL (optional)
+
+# CORS support
+django-cors-headers==4.9.0
+
+# Environment variables
+django-environ==0.13.0
+
+# Filtering and search
+django-filter==24.3
+
+# Testing
+pytest==9.0.2
+pytest-django==4.8.0
+factory-boy==3.3.3
+faker==40.12.0
+
+# Code quality (optional)
+black==24.4.2
+flake8==7.0.0
+isort==5.13.2
+
+# Production (optional)
+gunicorn==22.0.0
+whitenoise==6.7.0

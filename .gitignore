@@ -1,0 +1,65 @@
+# Workspace root — covers finance_dashboard/ and other folders
+
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments (anywhere)
+.venv/
+venv/
+env/
+ENV/
+
+# Django (paths match at any depth)
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Typical Django collectstatic / user uploads
+finance_dashboard/media/
+finance_dashboard/staticfiles/
+static_root/
+
+# Environment and secrets
+.env
+.env.local
+*.pem
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+hypothesis/
+
+# Type checkers / linters (cache)
+.mypy_cache/
+.ruff_cache/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / packaging
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Optional: local Docker overrides
+docker-compose.override.yml
